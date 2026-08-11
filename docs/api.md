@@ -7,6 +7,9 @@ $SLPC_API_TOKEN`.
 Bind it to a private interface. The service holds the SimpleLogin API key and
 an unlocked Proton keyring; the clients hold neither.
 
+Shapes are normative here; behaviour, status codes and compatibility rules are
+normative in [contract.md](contract.md).
+
 ## `POST /reverse-alias`
 
 Create or find the reverse alias for a contact, and write its Proton card.

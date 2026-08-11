@@ -76,9 +76,11 @@ See [docs/api.md](docs/api.md).
 
 ## Status
 
-The Go core is usable. Android and extension front ends are next; see
-[docs/design.md](docs/design.md) for what they do and why the work splits this
-way.
+The Go core builds, tests and refuses to half-work; the paths needing real
+credentials are unverified. [docs/contract.md](docs/contract.md) holds the
+invariants, the API behaviour clients may rely on, and the definition of done
+per milestone. [docs/design.md](docs/design.md) explains why the work splits
+this way.
 
 ## Building
 
